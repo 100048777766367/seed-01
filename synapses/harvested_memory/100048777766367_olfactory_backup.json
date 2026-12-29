@@ -2,29 +2,29 @@
     "contract": "bodhi.olfactory.v2",
     "identity": "100048777766367/olfactory",
     "source": "olfactory_nose",
-    "epoch": 4,
-    "timestamp": 1798497330,
-    "cid": "16fa5f6f940b26af2db80e1120d9128897091ef21c5ff80978069ec5991498e824707cc0f7b3443c61eecb91af756015a99102600dd2360890414b1da5b54bd9",
+    "epoch": 5,
+    "timestamp": 1798528633,
+    "cid": "4376fe8a97105928916e5051e04bb8c985c05ec7eb9c7b960ef2f393038edc8b11533b1702569fd534c98958a2ad1a6fc6b76c6e74463d13c65a3c242f243ed2",
     "features": [
-        0.377,
-        0.3913
+        0.3669,
+        0.3738
     ],
     "chemical_signature": [
-        0.6509,
-        0.263,
+        0.7813,
+        0.202,
         0.0,
-        0.4993
+        0.399
     ],
     "molecular_assay": {
-        "pubchem_cid": 31276,
-        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/31276",
-        "image_2d_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/31276/PNG",
-        "title": "Isoamyl Acetate",
-        "formula": "C7H14O2",
-        "smiles": "CC(C)CCOC(=O)C",
-        "molecular_weight": 130.18,
-        "xlogp": 2.0,
-        "tpsa": 26.3,
+        "pubchem_cid": 16666,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/16666",
+        "image_2d_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/16666/PNG",
+        "title": "(-)-Menthol",
+        "formula": "C10H20O",
+        "smiles": "CC1CCC(C(C1)O)C(C)C",
+        "molecular_weight": 156.26,
+        "xlogp": 3.0,
+        "tpsa": 20.2,
         "structural_alerts": [],
         "classification": "🌿 SWEET_FLORAL_AROMA",
         "data_source": "pubchem_pug_rest_live"
