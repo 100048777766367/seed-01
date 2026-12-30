@@ -2,30 +2,31 @@
     "contract": "bodhi.olfactory.v2",
     "identity": "100048777766367/olfactory",
     "source": "olfactory_nose",
-    "epoch": 6,
-    "timestamp": 1798574590,
-    "cid": "4cde491679228d133f651ccf441751e6703e95f842740521254e70f3b899e8e9b6f580f2945ec90b934f4caa57f088c054ee1a958675b769cb5391fd0e75ab55",
+    "epoch": 7,
+    "timestamp": 1798612880,
+    "cid": "9a212a2d246112a3cbc77b6ed555f50515e4aa4707bea7f5b3ee805cb3037fabc40d7f08c9adb07e4a10dad3b19e90f112124d9866ef61f470d36a78d7eaeb4c",
     "features": [
-        0.1559,
+        0.1756,
         0.76
     ],
     "chemical_signature": [
-        0.821,
-        0.295,
-        0.35,
-        0.3685
+        0.6608,
+        0.171,
+        0.7,
+        0.4917
     ],
     "molecular_assay": {
-        "pubchem_cid": 3314,
-        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/3314",
-        "image_2d_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/3314/PNG",
-        "title": "Eugenol",
-        "formula": "C10H12O2",
-        "smiles": "COC1=C(C=CC(=C1)CC=C)O",
-        "molecular_weight": 164.2,
-        "xlogp": 2.0,
-        "tpsa": 29.5,
+        "pubchem_cid": 637511,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/637511",
+        "image_2d_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/637511/PNG",
+        "title": "Cinnamaldehyde",
+        "formula": "C9H8O",
+        "smiles": "C1=CC=C(C=C1)C=CC=O",
+        "molecular_weight": 132.16,
+        "xlogp": 1.9,
+        "tpsa": 17.1,
         "structural_alerts": [
+            "CONJUGATED_ENAL_SPICE_MOTIF",
             "ALLYL_PHENOL_SPICE_MOTIF"
         ],
         "classification": "🌶️ PUNGENT_SPICE_SULFUR",
