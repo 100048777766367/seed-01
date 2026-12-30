@@ -2,32 +2,31 @@
     "contract": "bodhi.olfactory.v2",
     "identity": "100048777766367/olfactory",
     "source": "olfactory_nose",
-    "epoch": 7,
-    "timestamp": 1798612880,
-    "cid": "9a212a2d246112a3cbc77b6ed555f50515e4aa4707bea7f5b3ee805cb3037fabc40d7f08c9adb07e4a10dad3b19e90f112124d9866ef61f470d36a78d7eaeb4c",
+    "epoch": 8,
+    "timestamp": 1798659558,
+    "cid": "f7cfb618e3d1202f449c73e1fc982bcb649f4a1be7f79757cd1f5056c7423a389d119d25b2f5688a8c40072f8c57083d59483f1b39bfffacf63af7ac0fbf1740",
     "features": [
-        0.1756,
+        0.1474,
         0.76
     ],
     "chemical_signature": [
-        0.6608,
-        0.171,
-        0.7,
-        0.4917
+        0.7315,
+        0.506,
+        1.0,
+        0.4373
     ],
     "molecular_assay": {
-        "pubchem_cid": 637511,
-        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/637511",
-        "image_2d_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/637511/PNG",
-        "title": "Cinnamaldehyde",
-        "formula": "C9H8O",
-        "smiles": "C1=CC=C(C=C1)C=CC=O",
-        "molecular_weight": 132.16,
-        "xlogp": 1.9,
-        "tpsa": 17.1,
+        "pubchem_cid": 16590,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/16590",
+        "image_2d_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/16590/PNG",
+        "title": "Diallyl Disulfide",
+        "formula": "C6H10S2",
+        "smiles": "C=CCSSCC=C",
+        "molecular_weight": 146.3,
+        "xlogp": 2.2,
+        "tpsa": 50.6,
         "structural_alerts": [
-            "CONJUGATED_ENAL_SPICE_MOTIF",
-            "ALLYL_PHENOL_SPICE_MOTIF"
+            "ORGANOSULFUR_ALLIUM_MOTIF"
         ],
         "classification": "🌶️ PUNGENT_SPICE_SULFUR",
         "data_source": "pubchem_pug_rest_live"
