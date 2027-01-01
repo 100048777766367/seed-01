@@ -2,29 +2,29 @@
     "contract": "bodhi.olfactory.v2",
     "identity": "100048777766367/olfactory",
     "source": "olfactory_nose",
-    "epoch": 11,
-    "timestamp": 1798787122,
-    "cid": "dfd0d737c46c069ca05eb7dd332e93890ec6a2ba4ad79d734a19a9a007765c95da5e33c4dc3fb4e3ffa845aac34a3db3f783e0ccbf85f1fee906868ca47f632f",
+    "epoch": 12,
+    "timestamp": 1798833397,
+    "cid": "ce3de98a95978278bfbb4cda986b6665ee8128aa8239a06687dcefb20aec633c4e39616d079bb8b8f047d93ca8dbbda8da9157e289501c0d13cf15ec26409126",
     "features": [
-        0.3684,
-        0.3744
+        0.377,
+        0.3913
     ],
     "chemical_signature": [
-        0.7712,
-        0.202,
+        0.6509,
+        0.263,
         0.0,
-        0.4067
+        0.4993
     ],
     "molecular_assay": {
-        "pubchem_cid": 6549,
-        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/6549",
-        "image_2d_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/6549/PNG",
-        "title": "Linalool",
-        "formula": "C10H18O",
-        "smiles": "CC(=CCCC(C)(C=C)O)C",
-        "molecular_weight": 154.25,
-        "xlogp": 2.7,
-        "tpsa": 20.2,
+        "pubchem_cid": 31276,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/31276",
+        "image_2d_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/31276/PNG",
+        "title": "Isoamyl Acetate",
+        "formula": "C7H14O2",
+        "smiles": "CC(C)CCOC(=O)C",
+        "molecular_weight": 130.18,
+        "xlogp": 2.0,
+        "tpsa": 26.3,
         "structural_alerts": [],
         "classification": "🌿 SWEET_FLORAL_AROMA",
         "data_source": "pubchem_pug_rest_live"
