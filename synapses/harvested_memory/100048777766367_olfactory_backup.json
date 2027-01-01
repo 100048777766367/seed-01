@@ -2,29 +2,29 @@
     "contract": "bodhi.olfactory.v2",
     "identity": "100048777766367/olfactory",
     "source": "olfactory_nose",
-    "epoch": 10,
-    "timestamp": 1798746954,
-    "cid": "f72c3df4abb821c38cc1ffd2237bae19a416f6a60247a69af80f8edd50c0567b62a22f6f105268e18585c89c07c2d8c9bbb4fef4668a6b4b16fcf1f7cab498da",
+    "epoch": 11,
+    "timestamp": 1798787122,
+    "cid": "dfd0d737c46c069ca05eb7dd332e93890ec6a2ba4ad79d734a19a9a007765c95da5e33c4dc3fb4e3ffa845aac34a3db3f783e0ccbf85f1fee906868ca47f632f",
     "features": [
-        0.415,
-        0.348
+        0.3684,
+        0.3744
     ],
     "chemical_signature": [
-        0.6811,
+        0.7712,
+        0.202,
         0.0,
-        0.0,
-        0.476
+        0.4067
     ],
     "molecular_assay": {
-        "pubchem_cid": 440917,
-        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/440917",
-        "image_2d_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/440917/PNG",
-        "title": "(+)-Limonene",
-        "formula": "C10H16",
-        "smiles": "CC1=CCC(CC1)C(=C)C",
-        "molecular_weight": 136.23,
-        "xlogp": 3.4,
-        "tpsa": 0.0,
+        "pubchem_cid": 6549,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/6549",
+        "image_2d_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/6549/PNG",
+        "title": "Linalool",
+        "formula": "C10H18O",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "molecular_weight": 154.25,
+        "xlogp": 2.7,
+        "tpsa": 20.2,
         "structural_alerts": [],
         "classification": "🌿 SWEET_FLORAL_AROMA",
         "data_source": "pubchem_pug_rest_live"
